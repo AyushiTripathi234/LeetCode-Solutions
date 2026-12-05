@@ -50,6 +50,7 @@ My solutions to LeetCode problems using C++
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
 |  |
@@ -73,6 +74,7 @@ My solutions to LeetCode problems using C++
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
 |  |
 | ------- |
@@ -140,4 +142,8 @@ My solutions to LeetCode problems using C++
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
