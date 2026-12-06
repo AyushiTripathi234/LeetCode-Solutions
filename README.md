@@ -28,6 +28,7 @@ My solutions to LeetCode problems using C++
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0367-valid-perfect-square](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0415-add-strings) |
@@ -42,6 +43,7 @@ My solutions to LeetCode problems using C++
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0043-multiply-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0205-isomorphic-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0415-add-strings) |
@@ -70,6 +72,7 @@ My solutions to LeetCode problems using C++
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0415-add-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
