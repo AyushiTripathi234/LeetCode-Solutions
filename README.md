@@ -49,6 +49,7 @@ My solutions to LeetCode problems using C++
 | [0205-isomorphic-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0290-word-pattern) |
+| [0392-is-subsequence](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
@@ -110,6 +111,7 @@ My solutions to LeetCode problems using C++
 |  |
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
+| [0392-is-subsequence](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
@@ -156,6 +158,7 @@ My solutions to LeetCode problems using C++
 ## Two Pointers
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
