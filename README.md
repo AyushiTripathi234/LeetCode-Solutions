@@ -8,6 +8,7 @@ My solutions to LeetCode problems using C++
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0119-pascals-triangle-ii](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
+| [0204-count-primes](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0598-range-addition-ii](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0598-range-addition-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0989-add-to-array-form-of-integer) |
@@ -31,6 +32,7 @@ My solutions to LeetCode problems using C++
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0043-multiply-strings) |
+| [0204-count-primes](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0367-valid-perfect-square](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0415-add-strings) |
@@ -141,6 +143,7 @@ My solutions to LeetCode problems using C++
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
@@ -170,4 +173,20 @@ My solutions to LeetCode problems using C++
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
