@@ -64,6 +64,7 @@ My solutions to LeetCode problems using C++
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
@@ -80,11 +81,13 @@ My solutions to LeetCode problems using C++
 | [0424-longest-repeating-character-replacement](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [1331-rank-transform-of-an-array](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
@@ -114,6 +117,7 @@ My solutions to LeetCode problems using C++
 | [0242-valid-anagram](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0976-largest-perimeter-triangle](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1331-rank-transform-of-an-array](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -124,6 +128,7 @@ My solutions to LeetCode problems using C++
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
