@@ -9,6 +9,7 @@ My solutions to LeetCode problems using C++
 | [0014-longest-common-prefix](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0119-pascals-triangle-ii](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0204-count-primes](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0204-count-primes) |
+| [0414-third-maximum-number](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0598-range-addition-ii](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0598-range-addition-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0989-add-to-array-form-of-integer) |
@@ -115,6 +116,7 @@ My solutions to LeetCode problems using C++
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0414-third-maximum-number](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0976-largest-perimeter-triangle](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1331-rank-transform-of-an-array](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
