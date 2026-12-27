@@ -21,6 +21,7 @@ My solutions to LeetCode problems using C++
 | [3477-fruits-into-baskets-ii](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3866-first-unique-even-element](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3866-first-unique-even-element) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Sliding Window
 |  |
@@ -88,12 +89,14 @@ My solutions to LeetCode problems using C++
 | [1814-count-nice-pairs-in-an-array](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3866-first-unique-even-element](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3866-first-unique-even-element) |
 ## Counting
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3866-first-unique-even-element](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3866-first-unique-even-element) |
 ## Simulation
 |  |
 | ------- |
