@@ -46,6 +46,7 @@ My solutions to LeetCode problems using C++
 | [1814-count-nice-pairs-in-an-array](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
 | [3360-stone-removal-game](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [3894-traffic-signal-color](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -69,6 +70,7 @@ My solutions to LeetCode problems using C++
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -101,6 +103,7 @@ My solutions to LeetCode problems using C++
 | [3477-fruits-into-baskets-ii](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
