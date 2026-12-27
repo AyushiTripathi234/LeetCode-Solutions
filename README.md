@@ -21,6 +21,7 @@ My solutions to LeetCode problems using C++
 | [3477-fruits-into-baskets-ii](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Sliding Window
 |  |
 | ------- |
@@ -191,6 +192,7 @@ My solutions to LeetCode problems using C++
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/0204-count-primes) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/AyushiTripathi234/LeetCode-Solutions/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Primality Test
 |  |
 | ------- |
